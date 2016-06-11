@@ -1,17 +1,14 @@
 Welcome to the weather wiki!
 
-# Restful API
+# Environment Set Up
 =====
-
-## School
-
 ----
-Post    /admin/school
+Download Xcode
 ----
 
-http://52.25.82.212:8080/admin/school  
-
-**Request**
+----
+Download Xcode
+----
 ``` 
 {
     "name" : "GeorgeTown University",
